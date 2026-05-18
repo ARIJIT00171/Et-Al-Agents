@@ -6,6 +6,28 @@ Your restaurant starts in the red. You have 30 simulated days to turn it around.
 
 ---
 
+## Run our agent (Et Al Agents)
+
+```bash
+pip install -r requirements.txt
+export OPENAI_API_KEY=sk-...                 # litellm proxy key
+export RESTBENCH_URL=http://52.48.183.209:8001
+# optional override:
+# export AGENT_MODEL=openai/gpt-5.1
+
+python -m agents.my_new_agent
+```
+
+This runs `agents/my_new_agent.py` across seeds × scenarios. Per-game logs
+land in `logs/games/<game_id>/` and cross-game priors accumulate in
+`logs/priors/`.
+
+Supporting modules:
+- `agents/agent_state.py` — file-backed per-game persistence + cross-game priors
+- `agents/agent_signals.py` — extracts 13 observation signals into state each turn
+
+---
+
 ## Get Started (5 minutes)
 
 ### 1. Clone and install
