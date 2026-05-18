@@ -1,0 +1,80 @@
+[
+  {
+    "fingerprint": "5b2aef72",
+    "final_score": 43277.95,
+    "scenario_flags": [],
+    "alerts_seen_count": 0,
+    "stockout_count": 0,
+    "timestamp": 1779113263.3886108
+  },
+  {
+    "fingerprint": "4b73c59e",
+    "final_score": 42369.11,
+    "scenario_flags": [],
+    "alerts_seen_count": 0,
+    "stockout_count": 1,
+    "timestamp": 1779113585.8431604
+  },
+  {
+    "fingerprint": "5843e072",
+    "final_score": 10801.31,
+    "scenario_flags": [
+      "supply_warning",
+      "capacity_constrained"
+    ],
+    "alerts_seen_count": 1,
+    "stockout_count": 1,
+    "timestamp": 1779113838.729741
+  },
+  {
+    "fingerprint": "4b73c59e",
+    "final_score": null,
+    "scenario_flags": [],
+    "alerts_seen_count": 0,
+    "stockout_count": 1,
+    "timestamp": 1779114185.8979383
+  },
+  {
+    "fingerprint": "4b73c59e",
+    "final_score": 42682.61,
+    "scenario_flags": [],
+    "alerts_seen_count": 0,
+    "stockout_count": 2,
+    "timestamp": 1779114510.783213
+  },
+  {
+    "fingerprint": "5843e072",
+    "final_score": 19426.48,
+    "scenario_flags": [
+      "supply_warning",
+      "capacity_constrained"
+    ],
+    "alerts_seen_count": 1,
+    "stockout_count": 1,
+    "timestamp": 1779114754.6595118
+  },
+  {
+    "fingerprint": "1cacc2b4",
+    "final_score": 50633.02,
+    "scenario_flags": [],
+    "alerts_seen_count": 1,
+    "stockout_count": 1,
+    "timestamp": 1779115026.770749
+  },
+  {
+    "fingerprint": "4b73c59e",
+    "final_score": 57324.21,
+    "scenario_flags": [],
+    "alerts_seen_count": 0,
+    "stockout_count": 1,
+    "timestamp": 1779115340.8246207
+  },
+  {
+    "fingerprint": "4b73c59e",
+    "final_score": 40529.99,
+    "scenario_flags": [],
+    "alerts_seen_count": 0,
+    "stockout_count": 1,
+    "timestamp": 1779115642.3296354
+  }
+]

@@ -1,0 +1,198 @@
+{
+  "game_id": "4b73c59e_9114286731",
+  "scenario_fingerprint": "4b73c59e85eee657e27d44afae30f43469926661a5c3bae98a7223cddc0cdabf",
+  "final_score": 42682.61,
+  "score_decomposition": {
+    "net_profit": 43552.22,
+    "satisfaction_penalty": 0.0,
+    "reputation_penalty": 0.0,
+    "walkout_penalty": 847.0,
+    "waste_penalty": 22.61,
+    "total_score": 42682.61
+  },
+  "days_survived": 30,
+  "final_cash": 58552.22,
+  "stockout_days": [
+    "Sunday",
+    "Sunday"
+  ],
+  "alerts_seen": [],
+  "scenario_flags": {},
+  "supplier_reliability_final": {
+    "Canal Dairy Co.": {
+      "alpha": 67.63397090000001,
+      "beta": 16.0136691,
+      "posterior_mean": 0.8085580286544845,
+      "n_samples": 81.6
+    },
+    "Fresh Farms NL": {
+      "alpha": 127.79678939999991,
+      "beta": 11.0955106,
+      "posterior_mean": 0.9201142856731438,
+      "n_samples": 136.9
+    },
+    "Nordic Fish Co.": {
+      "alpha": 46.57879999999999,
+      "beta": 1.56,
+      "posterior_mean": 0.9675937081938062,
+      "n_samples": 46.1
+    },
+    "Italian Imports Co.": {
+      "alpha": 61.611516300000005,
+      "beta": 8.792143699999997,
+      "posterior_mean": 0.8751180876107862,
+      "n_samples": 68.4
+    }
+  },
+  "dow_covers_observed": {
+    "Monday": [
+      134.0,
+      101.0,
+      146.0,
+      139.0
+    ],
+    "Tuesday": [
+      145.0,
+      118.0,
+      115.0,
+      144.0
+    ],
+    "Wednesday": [
+      258.0,
+      192.0,
+      118.0,
+      174.0
+    ],
+    "Thursday": [
+      255.0,
+      92.0,
+      208.0,
+      131.0
+    ],
+    "Friday": [
+      254.0,
+      274.0,
+      308.0,
+      234.0
+    ],
+    "Saturday": [
+      57.0,
+      269.0,
+      194.0,
+      165.0
+    ],
+    "Sunday": [
+      266.0,
+      130.0,
+      188.0,
+      181.0
+    ]
+  },
+  "dish_sales_final": {
+    "Mushroom Risotto": [
+      55.0,
+      25.0,
+      21.0,
+      37.0,
+      22.0,
+      40.0,
+      23.0
+    ],
+    "Pizza Margherita": [
+      36.0,
+      17.0,
+      12.0,
+      31.0,
+      21.0,
+      36.0,
+      32.0
+    ],
+    "Mushroom Tagliatelle": [
+      14.0,
+      33.0,
+      38.0,
+      30.0,
+      11.0,
+      27.0,
+      19.0
+    ],
+    "Grilled Salmon": [
+      55.0,
+      44.0,
+      19.0,
+      17.0,
+      24.0,
+      21.0,
+      30.0
+    ],
+    "Chicken Parmesan": [
+      30.0,
+      24.0,
+      18.0,
+      32.0,
+      22.0,
+      53.0,
+      25.0
+    ],
+    "Pizza Pepperoni": [
+      30.0,
+      22.0,
+      25.0,
+      11.0,
+      24.0,
+      22.0,
+      14.0
+    ],
+    "Chicken Caesar Salad": [
+      45.0,
+      13.0,
+      17.0,
+      34.0,
+      16.0,
+      38.0,
+      29.0
+    ],
+    "Spaghetti Carbonara": [
+      8.0,
+      24.0,
+      45.0,
+      21.0,
+      24.0,
+      25.0,
+      22.0
+    ]
+  },
+  "reputation_trajectory": [
+    "Very Good",
+    "Very Good",
+    "Very Good",
+    "Very Good",
+    "Very Good",
+    "Very Good",
+    "Very Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good"
+  ],
+  "ended_at": "2026-05-18T14:28:30Z"
+}

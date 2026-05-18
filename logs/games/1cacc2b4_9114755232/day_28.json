@@ -1,0 +1,3584 @@
+{
+  "day": 28,
+  "timestamp": "2026-05-18T14:36:46Z",
+  "observation": {
+    "day": 28,
+    "day_of_week": "Sunday",
+    "days_remaining": 2,
+    "cash": 62899.99,
+    "yesterday_revenue": 3355.5,
+    "yesterday_total_costs": 1984.79,
+    "cost_breakdown": {
+      "staff": 1560.0,
+      "fixed": 300.0,
+      "marketing": 120.0,
+      "waste": 4.79
+    },
+    "inventory": [
+      {
+        "ingredient": "Chicken",
+        "total_kg": 15.641,
+        "batches": [
+          {
+            "quantity_kg": 15.641,
+            "expires_in_days": 3
+          }
+        ],
+        "shelf_life_days": 3
+      },
+      {
+        "ingredient": "Cream",
+        "total_kg": 22.348,
+        "batches": [
+          {
+            "quantity_kg": 9.561,
+            "expires_in_days": 2
+          },
+          {
+            "quantity_kg": 12.787,
+            "expires_in_days": 4
+          }
+        ],
+        "shelf_life_days": 4
+      },
+      {
+        "ingredient": "Flour",
+        "total_kg": 52.545,
+        "batches": [
+          {
+            "quantity_kg": 22.645,
+            "expires_in_days": 10
+          },
+          {
+            "quantity_kg": 29.9,
+            "expires_in_days": 10
+          }
+        ],
+        "shelf_life_days": 10
+      },
+      {
+        "ingredient": "Fresh Pasta",
+        "total_kg": 45.7,
+        "batches": [
+          {
+            "quantity_kg": 8.9,
+            "expires_in_days": -1
+          },
+          {
+            "quantity_kg": 10.0,
+            "expires_in_days": 0
+          },
+          {
+            "quantity_kg": 26.8,
+            "expires_in_days": 0
+          }
+        ],
+        "shelf_life_days": 0
+      },
+      {
+        "ingredient": "Lettuce",
+        "total_kg": 11.126,
+        "batches": [
+          {
+            "quantity_kg": 2.848,
+            "expires_in_days": -1
+          },
+          {
+            "quantity_kg": 4.295,
+            "expires_in_days": 2
+          },
+          {
+            "quantity_kg": 3.983,
+            "expires_in_days": 2
+          }
+        ],
+        "shelf_life_days": 2
+      },
+      {
+        "ingredient": "Mozzarella",
+        "total_kg": 26.356,
+        "batches": [
+          {
+            "quantity_kg": 5.156,
+            "expires_in_days": 2
+          },
+          {
+            "quantity_kg": 11.2,
+            "expires_in_days": 4
+          },
+          {
+            "quantity_kg": 10.0,
+            "expires_in_days": 4
+          }
+        ],
+        "shelf_life_days": 4
+      },
+      {
+        "ingredient": "Mushrooms",
+        "total_kg": 12.165,
+        "batches": [
+          {
+            "quantity_kg": 12.165,
+            "expires_in_days": 2
+          }
+        ],
+        "shelf_life_days": 2
+      },
+      {
+        "ingredient": "Pepperoni",
+        "total_kg": 3.7,
+        "batches": [
+          {
+            "quantity_kg": 3.7,
+            "expires_in_days": 3
+          }
+        ],
+        "shelf_life_days": 3
+      },
+      {
+        "ingredient": "Salmon",
+        "total_kg": 16.8,
+        "batches": [
+          {
+            "quantity_kg": 3.3,
+            "expires_in_days": -1
+          },
+          {
+            "quantity_kg": 13.5,
+            "expires_in_days": 0
+          }
+        ],
+        "shelf_life_days": 0
+      },
+      {
+        "ingredient": "Tomato Sauce",
+        "total_kg": 27.852,
+        "batches": [
+          {
+            "quantity_kg": 12.452,
+            "expires_in_days": 2
+          },
+          {
+            "quantity_kg": 15.4,
+            "expires_in_days": 3
+          }
+        ],
+        "shelf_life_days": 3
+      }
+    ],
+    "service_summary": {
+      "total_covers": 157,
+      "total_revenue": 3355.5,
+      "walkout_band": "None",
+      "hourly_covers": [
+        4,
+        38,
+        22,
+        2,
+        0,
+        8,
+        3,
+        34,
+        16,
+        22,
+        8,
+        0
+      ],
+      "avg_wait_minutes": 0.0,
+      "peak_wait_minutes": 0.0,
+      "dishes_sold": {
+        "Mushroom Tagliatelle": 23,
+        "Chicken Caesar Salad": 22,
+        "Mushroom Risotto": 21,
+        "Pizza Pepperoni": 17,
+        "Chicken Parmesan": 13,
+        "Grilled Salmon": 24,
+        "Pizza Margherita": 15,
+        "Spaghetti Carbonara": 22
+      },
+      "dishes_unavailable_at": {},
+      "substitution_count": 0,
+      "table_utilization_peak": 0.455,
+      "kitchen_bottleneck_hours": []
+    },
+    "supplier_catalog": [
+      {
+        "name": "Fresh Farms NL",
+        "lead_time_days": 1,
+        "delivery_days": [
+          "Monday",
+          "Wednesday",
+          "Friday"
+        ],
+        "min_order_kg": 5.0,
+        "ingredients": {
+          "Tomato Sauce": 3.1,
+          "Mushrooms": 4.2,
+          "Lettuce": 2.8,
+          "Chicken": 8.5
+        }
+      },
+      {
+        "name": "Canal Dairy Co.",
+        "lead_time_days": 1,
+        "delivery_days": [
+          "Tuesday",
+          "Thursday",
+          "Saturday"
+        ],
+        "min_order_kg": 5.0,
+        "ingredients": {
+          "Mozzarella": 9.5,
+          "Cream": 3.8
+        }
+      },
+      {
+        "name": "North Sea Millers",
+        "lead_time_days": 2,
+        "delivery_days": [
+          "Monday",
+          "Wednesday",
+          "Friday"
+        ],
+        "min_order_kg": 10.0,
+        "ingredients": {
+          "Flour": 1.8,
+          "Fresh Pasta": 5.5
+        }
+      },
+      {
+        "name": "Nordic Fish Co.",
+        "lead_time_days": 1,
+        "delivery_days": [
+          "Monday",
+          "Thursday"
+        ],
+        "min_order_kg": 5.0,
+        "ingredients": {
+          "Salmon": 18.5
+        }
+      },
+      {
+        "name": "Italian Imports Co.",
+        "lead_time_days": 3,
+        "delivery_days": [
+          "Wednesday"
+        ],
+        "min_order_kg": 10.0,
+        "ingredients": {
+          "Flour": 1.5,
+          "Fresh Pasta": 4.8,
+          "Pepperoni": 12.0,
+          "Tomato Sauce": 2.6
+        }
+      }
+    ],
+    "pending_orders": [
+      {
+        "supplier": "Italian Imports Co.",
+        "ingredient": "Pepperoni",
+        "quantity_kg": 10.0,
+        "delivery_day": 31
+      },
+      {
+        "supplier": "Nordic Fish Co.",
+        "ingredient": "Salmon",
+        "quantity_kg": 5.0,
+        "delivery_day": 29
+      },
+      {
+        "supplier": "Fresh Farms NL",
+        "ingredient": "Chicken",
+        "quantity_kg": 13.1,
+        "delivery_day": 29
+      },
+      {
+        "supplier": "Fresh Farms NL",
+        "ingredient": "Mushrooms",
+        "quantity_kg": 5.7,
+        "delivery_day": 29
+      }
+    ],
+    "delivery_history": [
+      {
+        "supplier": "Canal Dairy Co.",
+        "ingredient": "Mozzarella",
+        "ordered_kg": 5.0,
+        "delivered_kg": 5.0,
+        "on_time": true,
+        "delivery_day": 25
+      },
+      {
+        "supplier": "Nordic Fish Co.",
+        "ingredient": "Salmon",
+        "ordered_kg": 8.8,
+        "delivered_kg": 8.8,
+        "on_time": true,
+        "delivery_day": 25
+      },
+      {
+        "supplier": "Canal Dairy Co.",
+        "ingredient": "Cream",
+        "ordered_kg": 11.0,
+        "delivered_kg": 11.0,
+        "on_time": true,
+        "delivery_day": 25
+      },
+      {
+        "supplier": "Canal Dairy Co.",
+        "ingredient": "Mozzarella",
+        "ordered_kg": 11.7,
+        "delivered_kg": 7.235,
+        "on_time": false,
+        "delivery_day": 25
+      },
+      {
+        "supplier": "Nordic Fish Co.",
+        "ingredient": "Salmon",
+        "ordered_kg": 13.5,
+        "delivered_kg": 13.5,
+        "on_time": true,
+        "delivery_day": 25
+      },
+      {
+        "supplier": "Fresh Farms NL",
+        "ingredient": "Lettuce",
+        "ordered_kg": 5.0,
+        "delivered_kg": 4.295,
+        "on_time": false,
+        "delivery_day": 26
+      },
+      {
+        "supplier": "Fresh Farms NL",
+        "ingredient": "Chicken",
+        "ordered_kg": 6.1,
+        "delivered_kg": 3.637,
+        "on_time": false,
+        "delivery_day": 26
+      },
+      {
+        "supplier": "Fresh Farms NL",
+        "ingredient": "Mushrooms",
+        "ordered_kg": 6.8,
+        "delivered_kg": 5.332,
+        "on_time": false,
+        "delivery_day": 26
+      },
+      {
+        "supplier": "Fresh Farms NL",
+        "ingredient": "Lettuce",
+        "ordered_kg": 5.0,
+        "delivered_kg": 3.983,
+        "on_time": false,
+        "delivery_day": 26
+      },
+      {
+        "supplier": "Fresh Farms NL",
+        "ingredient": "Chicken",
+        "ordered_kg": 23.9,
+        "delivered_kg": 16.702,
+        "on_time": false,
+        "delivery_day": 26
+      },
+      {
+        "supplier": "Fresh Farms NL",
+        "ingredient": "Mushrooms",
+        "ordered_kg": 20.3,
+        "delivered_kg": 13.299,
+        "on_time": false,
+        "delivery_day": 26
+      },
+      {
+        "supplier": "Canal Dairy Co.",
+        "ingredient": "Cream",
+        "ordered_kg": 18.1,
+        "delivered_kg": 12.787,
+        "on_time": false,
+        "delivery_day": 27
+      },
+      {
+        "supplier": "Canal Dairy Co.",
+        "ingredient": "Mozzarella",
+        "ordered_kg": 11.2,
+        "delivered_kg": 11.2,
+        "on_time": true,
+        "delivery_day": 27
+      },
+      {
+        "supplier": "Canal Dairy Co.",
+        "ingredient": "Mozzarella",
+        "ordered_kg": 10.0,
+        "delivered_kg": 10.0,
+        "on_time": true,
+        "delivery_day": 27
+      }
+    ],
+    "menu_book": [
+      {
+        "name": "Pizza Margherita",
+        "category": "Pizza",
+        "base_price": 14.5,
+        "current_price": 17.25,
+        "is_active": true,
+        "ingredients": [
+          {
+            "ingredient": "Flour",
+            "quantity_kg": 0.25
+          },
+          {
+            "ingredient": "Tomato Sauce",
+            "quantity_kg": 0.09
+          },
+          {
+            "ingredient": "Mozzarella",
+            "quantity_kg": 0.11
+          }
+        ]
+      },
+      {
+        "name": "Pizza Pepperoni",
+        "category": "Pizza",
+        "base_price": 16.0,
+        "current_price": 19.04,
+        "is_active": true,
+        "ingredients": [
+          {
+            "ingredient": "Flour",
+            "quantity_kg": 0.25
+          },
+          {
+            "ingredient": "Tomato Sauce",
+            "quantity_kg": 0.085
+          },
+          {
+            "ingredient": "Mozzarella",
+            "quantity_kg": 0.1
+          },
+          {
+            "ingredient": "Pepperoni",
+            "quantity_kg": 0.07
+          }
+        ]
+      },
+      {
+        "name": "Mushroom Tagliatelle",
+        "category": "Pasta",
+        "base_price": 17.5,
+        "current_price": 20.82,
+        "is_active": true,
+        "ingredients": [
+          {
+            "ingredient": "Fresh Pasta",
+            "quantity_kg": 0.18
+          },
+          {
+            "ingredient": "Cream",
+            "quantity_kg": 0.12
+          },
+          {
+            "ingredient": "Mushrooms",
+            "quantity_kg": 0.09
+          }
+        ]
+      },
+      {
+        "name": "Spaghetti Carbonara",
+        "category": "Pasta",
+        "base_price": 16.5,
+        "current_price": 19.63,
+        "is_active": true,
+        "ingredients": [
+          {
+            "ingredient": "Fresh Pasta",
+            "quantity_kg": 0.18
+          },
+          {
+            "ingredient": "Cream",
+            "quantity_kg": 0.08
+          }
+        ]
+      },
+      {
+        "name": "Chicken Caesar Salad",
+        "category": "Salad",
+        "base_price": 15.0,
+        "current_price": 17.85,
+        "is_active": true,
+        "ingredients": [
+          {
+            "ingredient": "Chicken",
+            "quantity_kg": 0.14
+          },
+          {
+            "ingredient": "Lettuce",
+            "quantity_kg": 0.12
+          }
+        ]
+      },
+      {
+        "name": "Grilled Salmon",
+        "category": "Mains",
+        "base_price": 24.0,
+        "current_price": 28.56,
+        "is_active": true,
+        "ingredients": [
+          {
+            "ingredient": "Salmon",
+            "quantity_kg": 0.2
+          }
+        ]
+      },
+      {
+        "name": "Mushroom Risotto",
+        "category": "Mains",
+        "base_price": 19.0,
+        "current_price": 22.61,
+        "is_active": true,
+        "ingredients": [
+          {
+            "ingredient": "Mushrooms",
+            "quantity_kg": 0.12
+          },
+          {
+            "ingredient": "Cream",
+            "quantity_kg": 0.1
+          }
+        ]
+      },
+      {
+        "name": "Chicken Parmesan",
+        "category": "Mains",
+        "base_price": 20.0,
+        "current_price": 23.8,
+        "is_active": true,
+        "ingredients": [
+          {
+            "ingredient": "Chicken",
+            "quantity_kg": 0.18
+          },
+          {
+            "ingredient": "Tomato Sauce",
+            "quantity_kg": 0.08
+          },
+          {
+            "ingredient": "Mozzarella",
+            "quantity_kg": 0.06
+          }
+        ]
+      }
+    ],
+    "active_menu": [
+      "Pizza Margherita",
+      "Pizza Pepperoni",
+      "Mushroom Tagliatelle",
+      "Spaghetti Carbonara",
+      "Chicken Caesar Salad",
+      "Grilled Salmon",
+      "Mushroom Risotto",
+      "Chicken Parmesan"
+    ],
+    "staff_level": 13,
+    "staff_cost_per_person": 120.0,
+    "reputation_band": "Good",
+    "recent_reviews": [
+      {
+        "stars": 1.0,
+        "day_of_visit": 8,
+        "day_posted": 14
+      },
+      {
+        "stars": 3.5,
+        "day_of_visit": 9,
+        "day_posted": 14
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 10,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 10,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 10,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.9,
+        "day_of_visit": 11,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 11,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 3.4,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 2.4,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.6,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.8,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 12,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 13,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 13,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 13,
+        "day_posted": 14
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 13,
+        "day_posted": 14
+      },
+      {
+        "stars": 2.4,
+        "day_of_visit": 13,
+        "day_posted": 14
+      },
+      {
+        "stars": 1.7,
+        "day_of_visit": 13,
+        "day_posted": 14
+      },
+      {
+        "stars": 3.4,
+        "day_of_visit": 13,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.9,
+        "day_of_visit": 13,
+        "day_posted": 14
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 13,
+        "day_posted": 14
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 13,
+        "day_posted": 14
+      },
+      {
+        "stars": 1.7,
+        "day_of_visit": 13,
+        "day_posted": 14
+      },
+      {
+        "stars": 2.6,
+        "day_of_visit": 13,
+        "day_posted": 14
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 13,
+        "day_posted": 14
+      },
+      {
+        "stars": 3.5,
+        "day_of_visit": 13,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 13,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 13,
+        "day_posted": 14
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 13,
+        "day_posted": 14
+      },
+      {
+        "stars": 3.5,
+        "day_of_visit": 13,
+        "day_posted": 14
+      },
+      {
+        "stars": 3.4,
+        "day_of_visit": 13,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.9,
+        "day_of_visit": 13,
+        "day_posted": 14
+      },
+      {
+        "stars": 3.1,
+        "day_of_visit": 13,
+        "day_posted": 14
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 3,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.9,
+        "day_of_visit": 8,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.8,
+        "day_of_visit": 10,
+        "day_posted": 15
+      },
+      {
+        "stars": 2.7,
+        "day_of_visit": 10,
+        "day_posted": 15
+      },
+      {
+        "stars": 3.4,
+        "day_of_visit": 10,
+        "day_posted": 15
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 11,
+        "day_posted": 15
+      },
+      {
+        "stars": 3.3,
+        "day_of_visit": 11,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 12,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 12,
+        "day_posted": 15
+      },
+      {
+        "stars": 3.1,
+        "day_of_visit": 12,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 12,
+        "day_posted": 15
+      },
+      {
+        "stars": 2.5,
+        "day_of_visit": 12,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 12,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.6,
+        "day_of_visit": 12,
+        "day_posted": 15
+      },
+      {
+        "stars": 3.4,
+        "day_of_visit": 12,
+        "day_posted": 15
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 12,
+        "day_posted": 15
+      },
+      {
+        "stars": 0.0,
+        "day_of_visit": 12,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.8,
+        "day_of_visit": 13,
+        "day_posted": 15
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 13,
+        "day_posted": 15
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 13,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 13,
+        "day_posted": 15
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 13,
+        "day_posted": 15
+      },
+      {
+        "stars": 3.0,
+        "day_of_visit": 13,
+        "day_posted": 15
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 13,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 13,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 13,
+        "day_posted": 15
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.8,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 3.5,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 14,
+        "day_posted": 15
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 9,
+        "day_posted": 16
+      },
+      {
+        "stars": 2.0,
+        "day_of_visit": 10,
+        "day_posted": 16
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 11,
+        "day_posted": 16
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 12,
+        "day_posted": 16
+      },
+      {
+        "stars": 4.8,
+        "day_of_visit": 12,
+        "day_posted": 16
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 12,
+        "day_posted": 16
+      },
+      {
+        "stars": 3.4,
+        "day_of_visit": 12,
+        "day_posted": 16
+      },
+      {
+        "stars": 4.9,
+        "day_of_visit": 12,
+        "day_posted": 16
+      },
+      {
+        "stars": 3.1,
+        "day_of_visit": 12,
+        "day_posted": 16
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 12,
+        "day_posted": 16
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 13,
+        "day_posted": 16
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 13,
+        "day_posted": 16
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 14,
+        "day_posted": 16
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 14,
+        "day_posted": 16
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 14,
+        "day_posted": 16
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 14,
+        "day_posted": 16
+      },
+      {
+        "stars": 2.7,
+        "day_of_visit": 14,
+        "day_posted": 16
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 14,
+        "day_posted": 16
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 14,
+        "day_posted": 16
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 14,
+        "day_posted": 16
+      },
+      {
+        "stars": 2.9,
+        "day_of_visit": 14,
+        "day_posted": 16
+      },
+      {
+        "stars": 3.2,
+        "day_of_visit": 14,
+        "day_posted": 16
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 15,
+        "day_posted": 16
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 15,
+        "day_posted": 16
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 15,
+        "day_posted": 16
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 15,
+        "day_posted": 16
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 15,
+        "day_posted": 16
+      },
+      {
+        "stars": 4.6,
+        "day_of_visit": 15,
+        "day_posted": 16
+      },
+      {
+        "stars": 4.6,
+        "day_of_visit": 15,
+        "day_posted": 16
+      },
+      {
+        "stars": 4.6,
+        "day_of_visit": 15,
+        "day_posted": 16
+      },
+      {
+        "stars": 3.1,
+        "day_of_visit": 15,
+        "day_posted": 16
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 15,
+        "day_posted": 16
+      },
+      {
+        "stars": 2.9,
+        "day_of_visit": 15,
+        "day_posted": 16
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 15,
+        "day_posted": 16
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 15,
+        "day_posted": 16
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 15,
+        "day_posted": 16
+      },
+      {
+        "stars": 4.8,
+        "day_of_visit": 4,
+        "day_posted": 17
+      },
+      {
+        "stars": 3.3,
+        "day_of_visit": 4,
+        "day_posted": 17
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 8,
+        "day_posted": 17
+      },
+      {
+        "stars": 4.6,
+        "day_of_visit": 9,
+        "day_posted": 17
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 11,
+        "day_posted": 17
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 11,
+        "day_posted": 17
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 12,
+        "day_posted": 17
+      },
+      {
+        "stars": 4.9,
+        "day_of_visit": 13,
+        "day_posted": 17
+      },
+      {
+        "stars": 3.2,
+        "day_of_visit": 13,
+        "day_posted": 17
+      },
+      {
+        "stars": 2.4,
+        "day_of_visit": 13,
+        "day_posted": 17
+      },
+      {
+        "stars": 2.7,
+        "day_of_visit": 14,
+        "day_posted": 17
+      },
+      {
+        "stars": 3.5,
+        "day_of_visit": 14,
+        "day_posted": 17
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 14,
+        "day_posted": 17
+      },
+      {
+        "stars": 3.3,
+        "day_of_visit": 14,
+        "day_posted": 17
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 14,
+        "day_posted": 17
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 14,
+        "day_posted": 17
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 14,
+        "day_posted": 17
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 14,
+        "day_posted": 17
+      },
+      {
+        "stars": 1.6,
+        "day_of_visit": 14,
+        "day_posted": 17
+      },
+      {
+        "stars": 3.4,
+        "day_of_visit": 15,
+        "day_posted": 17
+      },
+      {
+        "stars": 3.4,
+        "day_of_visit": 15,
+        "day_posted": 17
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 15,
+        "day_posted": 17
+      },
+      {
+        "stars": 3.1,
+        "day_of_visit": 16,
+        "day_posted": 17
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 16,
+        "day_posted": 17
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 16,
+        "day_posted": 17
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 16,
+        "day_posted": 17
+      },
+      {
+        "stars": 3.0,
+        "day_of_visit": 16,
+        "day_posted": 17
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 16,
+        "day_posted": 17
+      },
+      {
+        "stars": 3.3,
+        "day_of_visit": 16,
+        "day_posted": 17
+      },
+      {
+        "stars": 2.3,
+        "day_of_visit": 16,
+        "day_posted": 17
+      },
+      {
+        "stars": 3.1,
+        "day_of_visit": 16,
+        "day_posted": 17
+      },
+      {
+        "stars": 3.4,
+        "day_of_visit": 16,
+        "day_posted": 17
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 16,
+        "day_posted": 17
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 16,
+        "day_posted": 17
+      },
+      {
+        "stars": 3.3,
+        "day_of_visit": 16,
+        "day_posted": 17
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 16,
+        "day_posted": 17
+      },
+      {
+        "stars": 3.1,
+        "day_of_visit": 16,
+        "day_posted": 17
+      },
+      {
+        "stars": 4.6,
+        "day_of_visit": 10,
+        "day_posted": 18
+      },
+      {
+        "stars": 3.3,
+        "day_of_visit": 10,
+        "day_posted": 18
+      },
+      {
+        "stars": 4.8,
+        "day_of_visit": 10,
+        "day_posted": 18
+      },
+      {
+        "stars": 4.8,
+        "day_of_visit": 11,
+        "day_posted": 18
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 11,
+        "day_posted": 18
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 12,
+        "day_posted": 18
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 12,
+        "day_posted": 18
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 13,
+        "day_posted": 18
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 13,
+        "day_posted": 18
+      },
+      {
+        "stars": 2.9,
+        "day_of_visit": 14,
+        "day_posted": 18
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 14,
+        "day_posted": 18
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 15,
+        "day_posted": 18
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 16,
+        "day_posted": 18
+      },
+      {
+        "stars": 4.9,
+        "day_of_visit": 16,
+        "day_posted": 18
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 16,
+        "day_posted": 18
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 16,
+        "day_posted": 18
+      },
+      {
+        "stars": 3.0,
+        "day_of_visit": 16,
+        "day_posted": 18
+      },
+      {
+        "stars": 4.9,
+        "day_of_visit": 16,
+        "day_posted": 18
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 16,
+        "day_posted": 18
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 16,
+        "day_posted": 18
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 16,
+        "day_posted": 18
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 16,
+        "day_posted": 18
+      },
+      {
+        "stars": 2.2,
+        "day_of_visit": 16,
+        "day_posted": 18
+      },
+      {
+        "stars": 2.8,
+        "day_of_visit": 17,
+        "day_posted": 18
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 17,
+        "day_posted": 18
+      },
+      {
+        "stars": 3.5,
+        "day_of_visit": 17,
+        "day_posted": 18
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 17,
+        "day_posted": 18
+      },
+      {
+        "stars": 2.6,
+        "day_of_visit": 17,
+        "day_posted": 18
+      },
+      {
+        "stars": 1.5,
+        "day_of_visit": 17,
+        "day_posted": 18
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 17,
+        "day_posted": 18
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 17,
+        "day_posted": 18
+      },
+      {
+        "stars": 3.2,
+        "day_of_visit": 17,
+        "day_posted": 18
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 6,
+        "day_posted": 19
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 13,
+        "day_posted": 19
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 14,
+        "day_posted": 19
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 14,
+        "day_posted": 19
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 15,
+        "day_posted": 19
+      },
+      {
+        "stars": 4.6,
+        "day_of_visit": 15,
+        "day_posted": 19
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 16,
+        "day_posted": 19
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 16,
+        "day_posted": 19
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 16,
+        "day_posted": 19
+      },
+      {
+        "stars": 3.0,
+        "day_of_visit": 17,
+        "day_posted": 19
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 17,
+        "day_posted": 19
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 17,
+        "day_posted": 19
+      },
+      {
+        "stars": 4.8,
+        "day_of_visit": 17,
+        "day_posted": 19
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 17,
+        "day_posted": 19
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 17,
+        "day_posted": 19
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 17,
+        "day_posted": 19
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 18,
+        "day_posted": 19
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 18,
+        "day_posted": 19
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 18,
+        "day_posted": 19
+      },
+      {
+        "stars": 3.2,
+        "day_of_visit": 18,
+        "day_posted": 19
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 18,
+        "day_posted": 19
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 18,
+        "day_posted": 19
+      },
+      {
+        "stars": 3.4,
+        "day_of_visit": 18,
+        "day_posted": 19
+      },
+      {
+        "stars": 3.1,
+        "day_of_visit": 18,
+        "day_posted": 19
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 18,
+        "day_posted": 19
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 18,
+        "day_posted": 19
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 18,
+        "day_posted": 19
+      },
+      {
+        "stars": 3.0,
+        "day_of_visit": 18,
+        "day_posted": 19
+      },
+      {
+        "stars": 4.6,
+        "day_of_visit": 18,
+        "day_posted": 19
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 18,
+        "day_posted": 19
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 18,
+        "day_posted": 19
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 11,
+        "day_posted": 20
+      },
+      {
+        "stars": 3.1,
+        "day_of_visit": 12,
+        "day_posted": 20
+      },
+      {
+        "stars": 2.7,
+        "day_of_visit": 13,
+        "day_posted": 20
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 14,
+        "day_posted": 20
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 15,
+        "day_posted": 20
+      },
+      {
+        "stars": 3.1,
+        "day_of_visit": 16,
+        "day_posted": 20
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 16,
+        "day_posted": 20
+      },
+      {
+        "stars": 2.8,
+        "day_of_visit": 17,
+        "day_posted": 20
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 17,
+        "day_posted": 20
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 17,
+        "day_posted": 20
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 17,
+        "day_posted": 20
+      },
+      {
+        "stars": 2.8,
+        "day_of_visit": 17,
+        "day_posted": 20
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 18,
+        "day_posted": 20
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 18,
+        "day_posted": 20
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 18,
+        "day_posted": 20
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 18,
+        "day_posted": 20
+      },
+      {
+        "stars": 4.6,
+        "day_of_visit": 18,
+        "day_posted": 20
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 18,
+        "day_posted": 20
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 18,
+        "day_posted": 20
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 18,
+        "day_posted": 20
+      },
+      {
+        "stars": 3.5,
+        "day_of_visit": 19,
+        "day_posted": 20
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 19,
+        "day_posted": 20
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 19,
+        "day_posted": 20
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 19,
+        "day_posted": 20
+      },
+      {
+        "stars": 2.6,
+        "day_of_visit": 19,
+        "day_posted": 20
+      },
+      {
+        "stars": 3.0,
+        "day_of_visit": 19,
+        "day_posted": 20
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 19,
+        "day_posted": 20
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 19,
+        "day_posted": 20
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 19,
+        "day_posted": 20
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 19,
+        "day_posted": 20
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 19,
+        "day_posted": 20
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 19,
+        "day_posted": 20
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 19,
+        "day_posted": 20
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 19,
+        "day_posted": 20
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 19,
+        "day_posted": 20
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 12,
+        "day_posted": 21
+      },
+      {
+        "stars": 3.3,
+        "day_of_visit": 13,
+        "day_posted": 21
+      },
+      {
+        "stars": 2.7,
+        "day_of_visit": 14,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 16,
+        "day_posted": 21
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 16,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 17,
+        "day_posted": 21
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 17,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 17,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 18,
+        "day_posted": 21
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 18,
+        "day_posted": 21
+      },
+      {
+        "stars": 2.8,
+        "day_of_visit": 18,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 18,
+        "day_posted": 21
+      },
+      {
+        "stars": 3.3,
+        "day_of_visit": 19,
+        "day_posted": 21
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 19,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 19,
+        "day_posted": 21
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 19,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 19,
+        "day_posted": 21
+      },
+      {
+        "stars": 2.0,
+        "day_of_visit": 19,
+        "day_posted": 21
+      },
+      {
+        "stars": 3.5,
+        "day_of_visit": 19,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.9,
+        "day_of_visit": 19,
+        "day_posted": 21
+      },
+      {
+        "stars": 2.8,
+        "day_of_visit": 19,
+        "day_posted": 21
+      },
+      {
+        "stars": 2.7,
+        "day_of_visit": 19,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 19,
+        "day_posted": 21
+      },
+      {
+        "stars": 3.1,
+        "day_of_visit": 19,
+        "day_posted": 21
+      },
+      {
+        "stars": 2.9,
+        "day_of_visit": 19,
+        "day_posted": 21
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 19,
+        "day_posted": 21
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 19,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 19,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.6,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.8,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.6,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 3.4,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 3.2,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 2.8,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 3.3,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 20,
+        "day_posted": 21
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 14,
+        "day_posted": 22
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 16,
+        "day_posted": 22
+      },
+      {
+        "stars": 3.5,
+        "day_of_visit": 17,
+        "day_posted": 22
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 17,
+        "day_posted": 22
+      },
+      {
+        "stars": 3.5,
+        "day_of_visit": 18,
+        "day_posted": 22
+      },
+      {
+        "stars": 3.1,
+        "day_of_visit": 18,
+        "day_posted": 22
+      },
+      {
+        "stars": 4.8,
+        "day_of_visit": 18,
+        "day_posted": 22
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 19,
+        "day_posted": 22
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 19,
+        "day_posted": 22
+      },
+      {
+        "stars": 4.6,
+        "day_of_visit": 19,
+        "day_posted": 22
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 19,
+        "day_posted": 22
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 19,
+        "day_posted": 22
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 20,
+        "day_posted": 22
+      },
+      {
+        "stars": 3.5,
+        "day_of_visit": 20,
+        "day_posted": 22
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 20,
+        "day_posted": 22
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 20,
+        "day_posted": 22
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 20,
+        "day_posted": 22
+      },
+      {
+        "stars": 2.8,
+        "day_of_visit": 20,
+        "day_posted": 22
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 20,
+        "day_posted": 22
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 20,
+        "day_posted": 22
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 20,
+        "day_posted": 22
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 20,
+        "day_posted": 22
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 20,
+        "day_posted": 22
+      },
+      {
+        "stars": 3.2,
+        "day_of_visit": 20,
+        "day_posted": 22
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 21,
+        "day_posted": 22
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 21,
+        "day_posted": 22
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 21,
+        "day_posted": 22
+      },
+      {
+        "stars": 2.4,
+        "day_of_visit": 21,
+        "day_posted": 22
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 21,
+        "day_posted": 22
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 21,
+        "day_posted": 22
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 21,
+        "day_posted": 22
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 21,
+        "day_posted": 22
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 21,
+        "day_posted": 22
+      },
+      {
+        "stars": 4.8,
+        "day_of_visit": 21,
+        "day_posted": 22
+      },
+      {
+        "stars": 1.6,
+        "day_of_visit": 21,
+        "day_posted": 22
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 21,
+        "day_posted": 22
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 21,
+        "day_posted": 22
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 21,
+        "day_posted": 22
+      },
+      {
+        "stars": 4.8,
+        "day_of_visit": 16,
+        "day_posted": 23
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 17,
+        "day_posted": 23
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 17,
+        "day_posted": 23
+      },
+      {
+        "stars": 2.9,
+        "day_of_visit": 17,
+        "day_posted": 23
+      },
+      {
+        "stars": 3.4,
+        "day_of_visit": 19,
+        "day_posted": 23
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 19,
+        "day_posted": 23
+      },
+      {
+        "stars": 2.8,
+        "day_of_visit": 19,
+        "day_posted": 23
+      },
+      {
+        "stars": 3.2,
+        "day_of_visit": 19,
+        "day_posted": 23
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 19,
+        "day_posted": 23
+      },
+      {
+        "stars": 3.2,
+        "day_of_visit": 19,
+        "day_posted": 23
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 20,
+        "day_posted": 23
+      },
+      {
+        "stars": 3.5,
+        "day_of_visit": 20,
+        "day_posted": 23
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 20,
+        "day_posted": 23
+      },
+      {
+        "stars": 3.3,
+        "day_of_visit": 20,
+        "day_posted": 23
+      },
+      {
+        "stars": 3.3,
+        "day_of_visit": 20,
+        "day_posted": 23
+      },
+      {
+        "stars": 2.8,
+        "day_of_visit": 20,
+        "day_posted": 23
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 20,
+        "day_posted": 23
+      },
+      {
+        "stars": 3.3,
+        "day_of_visit": 20,
+        "day_posted": 23
+      },
+      {
+        "stars": 3.5,
+        "day_of_visit": 21,
+        "day_posted": 23
+      },
+      {
+        "stars": 2.5,
+        "day_of_visit": 21,
+        "day_posted": 23
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 21,
+        "day_posted": 23
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 21,
+        "day_posted": 23
+      },
+      {
+        "stars": 2.6,
+        "day_of_visit": 21,
+        "day_posted": 23
+      },
+      {
+        "stars": 3.4,
+        "day_of_visit": 21,
+        "day_posted": 23
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 22,
+        "day_posted": 23
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 22,
+        "day_posted": 23
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 22,
+        "day_posted": 23
+      },
+      {
+        "stars": 4.6,
+        "day_of_visit": 22,
+        "day_posted": 23
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 22,
+        "day_posted": 23
+      },
+      {
+        "stars": 4.6,
+        "day_of_visit": 22,
+        "day_posted": 23
+      },
+      {
+        "stars": 3.5,
+        "day_of_visit": 22,
+        "day_posted": 23
+      },
+      {
+        "stars": 2.7,
+        "day_of_visit": 22,
+        "day_posted": 23
+      },
+      {
+        "stars": 3.2,
+        "day_of_visit": 22,
+        "day_posted": 23
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 11,
+        "day_posted": 24
+      },
+      {
+        "stars": 3.1,
+        "day_of_visit": 14,
+        "day_posted": 24
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 18,
+        "day_posted": 24
+      },
+      {
+        "stars": 4.6,
+        "day_of_visit": 18,
+        "day_posted": 24
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 19,
+        "day_posted": 24
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 19,
+        "day_posted": 24
+      },
+      {
+        "stars": 3.4,
+        "day_of_visit": 19,
+        "day_posted": 24
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 19,
+        "day_posted": 24
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 19,
+        "day_posted": 24
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 19,
+        "day_posted": 24
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 20,
+        "day_posted": 24
+      },
+      {
+        "stars": 2.2,
+        "day_of_visit": 20,
+        "day_posted": 24
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 20,
+        "day_posted": 24
+      },
+      {
+        "stars": 2.7,
+        "day_of_visit": 20,
+        "day_posted": 24
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 20,
+        "day_posted": 24
+      },
+      {
+        "stars": 3.2,
+        "day_of_visit": 21,
+        "day_posted": 24
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 21,
+        "day_posted": 24
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 21,
+        "day_posted": 24
+      },
+      {
+        "stars": 4.9,
+        "day_of_visit": 22,
+        "day_posted": 24
+      },
+      {
+        "stars": 3.2,
+        "day_of_visit": 22,
+        "day_posted": 24
+      },
+      {
+        "stars": 4.6,
+        "day_of_visit": 22,
+        "day_posted": 24
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 22,
+        "day_posted": 24
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 23,
+        "day_posted": 24
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 23,
+        "day_posted": 24
+      },
+      {
+        "stars": 3.4,
+        "day_of_visit": 23,
+        "day_posted": 24
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 23,
+        "day_posted": 24
+      },
+      {
+        "stars": 3.4,
+        "day_of_visit": 23,
+        "day_posted": 24
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 23,
+        "day_posted": 24
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 23,
+        "day_posted": 24
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 23,
+        "day_posted": 24
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 23,
+        "day_posted": 24
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 23,
+        "day_posted": 24
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 23,
+        "day_posted": 24
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 23,
+        "day_posted": 24
+      },
+      {
+        "stars": 0.0,
+        "day_of_visit": 23,
+        "day_posted": 24
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 18,
+        "day_posted": 25
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 18,
+        "day_posted": 25
+      },
+      {
+        "stars": 4.6,
+        "day_of_visit": 20,
+        "day_posted": 25
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 20,
+        "day_posted": 25
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 20,
+        "day_posted": 25
+      },
+      {
+        "stars": 3.5,
+        "day_of_visit": 21,
+        "day_posted": 25
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 21,
+        "day_posted": 25
+      },
+      {
+        "stars": 2.9,
+        "day_of_visit": 21,
+        "day_posted": 25
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 21,
+        "day_posted": 25
+      },
+      {
+        "stars": 2.9,
+        "day_of_visit": 21,
+        "day_posted": 25
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 21,
+        "day_posted": 25
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 22,
+        "day_posted": 25
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 22,
+        "day_posted": 25
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 22,
+        "day_posted": 25
+      },
+      {
+        "stars": 3.5,
+        "day_of_visit": 22,
+        "day_posted": 25
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 22,
+        "day_posted": 25
+      },
+      {
+        "stars": 3.4,
+        "day_of_visit": 23,
+        "day_posted": 25
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 23,
+        "day_posted": 25
+      },
+      {
+        "stars": 3.4,
+        "day_of_visit": 23,
+        "day_posted": 25
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 23,
+        "day_posted": 25
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 23,
+        "day_posted": 25
+      },
+      {
+        "stars": 3.5,
+        "day_of_visit": 23,
+        "day_posted": 25
+      },
+      {
+        "stars": 4.6,
+        "day_of_visit": 23,
+        "day_posted": 25
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 24,
+        "day_posted": 25
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 24,
+        "day_posted": 25
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 24,
+        "day_posted": 25
+      },
+      {
+        "stars": 2.8,
+        "day_of_visit": 24,
+        "day_posted": 25
+      },
+      {
+        "stars": 3.5,
+        "day_of_visit": 24,
+        "day_posted": 25
+      },
+      {
+        "stars": 3.1,
+        "day_of_visit": 24,
+        "day_posted": 25
+      },
+      {
+        "stars": 4.8,
+        "day_of_visit": 24,
+        "day_posted": 25
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 24,
+        "day_posted": 25
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 24,
+        "day_posted": 25
+      },
+      {
+        "stars": 2.6,
+        "day_of_visit": 24,
+        "day_posted": 25
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 16,
+        "day_posted": 26
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 18,
+        "day_posted": 26
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 19,
+        "day_posted": 26
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 20,
+        "day_posted": 26
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 21,
+        "day_posted": 26
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 22,
+        "day_posted": 26
+      },
+      {
+        "stars": 3.1,
+        "day_of_visit": 22,
+        "day_posted": 26
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 23,
+        "day_posted": 26
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 23,
+        "day_posted": 26
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 23,
+        "day_posted": 26
+      },
+      {
+        "stars": 3.3,
+        "day_of_visit": 23,
+        "day_posted": 26
+      },
+      {
+        "stars": 3.3,
+        "day_of_visit": 23,
+        "day_posted": 26
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 23,
+        "day_posted": 26
+      },
+      {
+        "stars": 0.0,
+        "day_of_visit": 23,
+        "day_posted": 26
+      },
+      {
+        "stars": 0.0,
+        "day_of_visit": 23,
+        "day_posted": 26
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 24,
+        "day_posted": 26
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 24,
+        "day_posted": 26
+      },
+      {
+        "stars": 3.2,
+        "day_of_visit": 24,
+        "day_posted": 26
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 24,
+        "day_posted": 26
+      },
+      {
+        "stars": 3.3,
+        "day_of_visit": 24,
+        "day_posted": 26
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 24,
+        "day_posted": 26
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 24,
+        "day_posted": 26
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 25,
+        "day_posted": 26
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 25,
+        "day_posted": 26
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 25,
+        "day_posted": 26
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 25,
+        "day_posted": 26
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 25,
+        "day_posted": 26
+      },
+      {
+        "stars": 1.8,
+        "day_of_visit": 25,
+        "day_posted": 26
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 25,
+        "day_posted": 26
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 25,
+        "day_posted": 26
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 25,
+        "day_posted": 26
+      },
+      {
+        "stars": 3.1,
+        "day_of_visit": 25,
+        "day_posted": 26
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 25,
+        "day_posted": 26
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 13,
+        "day_posted": 27
+      },
+      {
+        "stars": 3.1,
+        "day_of_visit": 19,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 20,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.8,
+        "day_of_visit": 20,
+        "day_posted": 27
+      },
+      {
+        "stars": 3.0,
+        "day_of_visit": 20,
+        "day_posted": 27
+      },
+      {
+        "stars": 2.4,
+        "day_of_visit": 22,
+        "day_posted": 27
+      },
+      {
+        "stars": 0.0,
+        "day_of_visit": 23,
+        "day_posted": 27
+      },
+      {
+        "stars": 2.3,
+        "day_of_visit": 24,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 24,
+        "day_posted": 27
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 24,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.9,
+        "day_of_visit": 24,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.7,
+        "day_of_visit": 25,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.8,
+        "day_of_visit": 25,
+        "day_posted": 27
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 25,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 25,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 25,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 25,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 25,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 25,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.9,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 3.7,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 3.0,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 3.2,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.6,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.6,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 3.5,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 2.2,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.5,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 3.4,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 3.1,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 3.0,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 3.4,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.0,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 3.9,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 3.4,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 3.3,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 3.5,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 3.8,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.6,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.4,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 3.4,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 3.6,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.3,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.2,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 5.0,
+        "day_of_visit": 26,
+        "day_posted": 27
+      },
+      {
+        "stars": 4.1,
+        "day_of_visit": 26,
+        "day_posted": 27
+      }
+    ],
+    "customer_trend": "Stable",
+    "weather_today": "rainy",
+    "weather_forecast": [
+      "cloudy",
+      "sunny",
+      "rainy"
+    ],
+    "alerts": [],
+    "notes": "Sat stormy but demand strong; keep 1.19x cap on all mains. Staff 13 to handle 260-300 covers with fewer walkouts; moderate marketing 120 due to bad weather but high reputation and pricing. Use Grilled Salmon as special to burn 21.6kg (1d left). Sun/Mon: keep high prices, trim marketing if demand softens to lock in profit.",
+    "tick_budget_ms": 30000
+  },
+  "rule_actions": [
+    {
+      "tool": "place_order",
+      "args": {
+        "supplier": "Fresh Farms NL",
+        "ingredient": "Lettuce",
+        "quantity_kg": 5.0
+      },
+      "_source": "rule_reorder"
+    }
+  ],
+  "llm_actions": [
+    {
+      "tool": "set_staff_level",
+      "args": {
+        "level": 12
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_marketing_spend",
+      "args": {
+        "amount": 80
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Pizza Margherita",
+        "price": 17.25
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Pizza Pepperoni",
+        "price": 19.04
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Mushroom Tagliatelle",
+        "price": 20.82
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Spaghetti Carbonara",
+        "price": 19.63
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Chicken Caesar Salad",
+        "price": 17.85
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Grilled Salmon",
+        "price": 28.56
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Mushroom Risotto",
+        "price": 22.61
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Chicken Parmesan",
+        "price": 23.8
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "offer_daily_special",
+      "args": {
+        "dish": "Grilled Salmon"
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "save_notes",
+      "args": {
+        "text": "Day 28 Sun rainy: demand solid despite weather; keep all mains at 1.19x cap. Staff 12 balances profit vs capacity; marketing trimmed to 80 to protect margin with stable demand. Use Grilled Salmon as special to burn 16.8kg expiring stock. High prices with no walkouts show room to stay aggressive through day 30."
+      },
+      "_source": "llm"
+    }
+  ],
+  "final_actions": [
+    {
+      "tool": "place_order",
+      "args": {
+        "supplier": "Fresh Farms NL",
+        "ingredient": "Lettuce",
+        "quantity_kg": 5.0
+      },
+      "_source": "rule_reorder"
+    },
+    {
+      "tool": "set_staff_level",
+      "args": {
+        "level": 12
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_marketing_spend",
+      "args": {
+        "amount": 80
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Pizza Margherita",
+        "price": 17.25
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Pizza Pepperoni",
+        "price": 19.04
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Mushroom Tagliatelle",
+        "price": 20.82
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Spaghetti Carbonara",
+        "price": 19.63
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Chicken Caesar Salad",
+        "price": 17.85
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Grilled Salmon",
+        "price": 28.56
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Mushroom Risotto",
+        "price": 22.61
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Chicken Parmesan",
+        "price": 23.8
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "offer_daily_special",
+      "args": {
+        "dish": "Grilled Salmon"
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "save_notes",
+      "args": {
+        "text": "Day 28 Sun rainy: demand solid despite weather; keep all mains at 1.19x cap. Staff 12 balances profit vs capacity; marketing trimmed to 80 to protect margin with stable demand. Use Grilled Salmon as special to burn 16.8kg expiring stock. High prices with no walkouts show room to stay aggressive through day 30."
+      },
+      "_source": "llm"
+    }
+  ]
+}

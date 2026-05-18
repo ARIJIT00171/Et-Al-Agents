@@ -1,0 +1,856 @@
+{
+  "day": 2,
+  "timestamp": "2026-05-18T14:18:54Z",
+  "observation": {
+    "day": 2,
+    "day_of_week": "Tuesday",
+    "days_remaining": 28,
+    "cash": 16624.08,
+    "yesterday_revenue": 3504.5,
+    "yesterday_total_costs": 1180.0,
+    "cost_breakdown": {
+      "staff": 840.0,
+      "fixed": 300.0,
+      "marketing": 40.0,
+      "waste": 0.0
+    },
+    "inventory": [
+      {
+        "ingredient": "Chicken",
+        "total_kg": 15.64,
+        "batches": [
+          {
+            "quantity_kg": 15.64,
+            "expires_in_days": 3
+          }
+        ],
+        "shelf_life_days": 3
+      },
+      {
+        "ingredient": "Cream",
+        "total_kg": 12.02,
+        "batches": [
+          {
+            "quantity_kg": 12.02,
+            "expires_in_days": 3
+          }
+        ],
+        "shelf_life_days": 3
+      },
+      {
+        "ingredient": "Flour",
+        "total_kg": 50.0,
+        "batches": [
+          {
+            "quantity_kg": 50.0,
+            "expires_in_days": 12
+          }
+        ],
+        "shelf_life_days": 12
+      },
+      {
+        "ingredient": "Fresh Pasta",
+        "total_kg": 30.06,
+        "batches": [
+          {
+            "quantity_kg": 30.06,
+            "expires_in_days": 2
+          }
+        ],
+        "shelf_life_days": 2
+      },
+      {
+        "ingredient": "Lettuce",
+        "total_kg": 9.0,
+        "batches": [
+          {
+            "quantity_kg": 9.0,
+            "expires_in_days": 2
+          }
+        ],
+        "shelf_life_days": 2
+      },
+      {
+        "ingredient": "Mozzarella",
+        "total_kg": 18.16,
+        "batches": [
+          {
+            "quantity_kg": 18.16,
+            "expires_in_days": 3
+          }
+        ],
+        "shelf_life_days": 3
+      },
+      {
+        "ingredient": "Mushrooms",
+        "total_kg": 10.32,
+        "batches": [
+          {
+            "quantity_kg": 10.32,
+            "expires_in_days": 2
+          }
+        ],
+        "shelf_life_days": 2
+      },
+      {
+        "ingredient": "Pepperoni",
+        "total_kg": 13.74,
+        "batches": [
+          {
+            "quantity_kg": 13.74,
+            "expires_in_days": 8
+          }
+        ],
+        "shelf_life_days": 8
+      },
+      {
+        "ingredient": "Salmon",
+        "total_kg": 13.4,
+        "batches": [
+          {
+            "quantity_kg": 13.4,
+            "expires_in_days": 1
+          }
+        ],
+        "shelf_life_days": 1
+      },
+      {
+        "ingredient": "Tomato Sauce",
+        "total_kg": 24.33,
+        "batches": [
+          {
+            "quantity_kg": 24.33,
+            "expires_in_days": 5
+          }
+        ],
+        "shelf_life_days": 5
+      }
+    ],
+    "service_summary": {
+      "total_covers": 175,
+      "total_revenue": 3504.5,
+      "walkout_band": "None",
+      "hourly_covers": [
+        1,
+        19,
+        33,
+        8,
+        3,
+        0,
+        9,
+        24,
+        54,
+        11,
+        11,
+        2
+      ],
+      "avg_wait_minutes": 0.0,
+      "peak_wait_minutes": 0.0,
+      "dishes_sold": {
+        "Mushroom Risotto": 27,
+        "Pizza Margherita": 22,
+        "Mushroom Tagliatelle": 16,
+        "Grilled Salmon": 23,
+        "Pizza Pepperoni": 18,
+        "Chicken Parmesan": 27,
+        "Chicken Caesar Salad": 25,
+        "Spaghetti Carbonara": 17
+      },
+      "dishes_unavailable_at": {},
+      "substitution_count": 0,
+      "table_utilization_peak": 0.773,
+      "kitchen_bottleneck_hours": []
+    },
+    "supplier_catalog": [
+      {
+        "name": "Fresh Farms NL",
+        "lead_time_days": 1,
+        "delivery_days": [
+          "Monday",
+          "Wednesday",
+          "Friday"
+        ],
+        "min_order_kg": 5.0,
+        "ingredients": {
+          "Tomato Sauce": 3.1,
+          "Mushrooms": 4.2,
+          "Lettuce": 2.8,
+          "Chicken": 8.5
+        }
+      },
+      {
+        "name": "Canal Dairy Co.",
+        "lead_time_days": 1,
+        "delivery_days": [
+          "Tuesday",
+          "Thursday",
+          "Saturday"
+        ],
+        "min_order_kg": 5.0,
+        "ingredients": {
+          "Mozzarella": 9.5,
+          "Cream": 3.8
+        }
+      },
+      {
+        "name": "North Sea Millers",
+        "lead_time_days": 2,
+        "delivery_days": [
+          "Monday",
+          "Wednesday",
+          "Friday"
+        ],
+        "min_order_kg": 10.0,
+        "ingredients": {
+          "Flour": 1.8,
+          "Fresh Pasta": 5.5
+        }
+      },
+      {
+        "name": "Nordic Fish Co.",
+        "lead_time_days": 1,
+        "delivery_days": [
+          "Monday",
+          "Thursday"
+        ],
+        "min_order_kg": 5.0,
+        "ingredients": {
+          "Salmon": 18.5
+        }
+      },
+      {
+        "name": "Italian Imports Co.",
+        "lead_time_days": 3,
+        "delivery_days": [
+          "Wednesday"
+        ],
+        "min_order_kg": 10.0,
+        "ingredients": {
+          "Flour": 1.5,
+          "Fresh Pasta": 4.8,
+          "Pepperoni": 12.0,
+          "Tomato Sauce": 2.6
+        }
+      }
+    ],
+    "pending_orders": [
+      {
+        "supplier": "Fresh Farms NL",
+        "ingredient": "Mushrooms",
+        "quantity_kg": 10.5,
+        "delivery_day": 3
+      },
+      {
+        "supplier": "Fresh Farms NL",
+        "ingredient": "Chicken",
+        "quantity_kg": 14.8,
+        "delivery_day": 3
+      },
+      {
+        "supplier": "Canal Dairy Co.",
+        "ingredient": "Mozzarella",
+        "quantity_kg": 8.7,
+        "delivery_day": 2
+      },
+      {
+        "supplier": "Italian Imports Co.",
+        "ingredient": "Flour",
+        "quantity_kg": 33.6,
+        "delivery_day": 10
+      },
+      {
+        "supplier": "Italian Imports Co.",
+        "ingredient": "Fresh Pasta",
+        "quantity_kg": 31.4,
+        "delivery_day": 10
+      },
+      {
+        "supplier": "Canal Dairy Co.",
+        "ingredient": "Cream",
+        "quantity_kg": 18.4,
+        "delivery_day": 2
+      },
+      {
+        "supplier": "Nordic Fish Co.",
+        "ingredient": "Salmon",
+        "quantity_kg": 6.3,
+        "delivery_day": 4
+      },
+      {
+        "supplier": "Fresh Farms NL",
+        "ingredient": "Lettuce",
+        "quantity_kg": 5.0,
+        "delivery_day": 3
+      },
+      {
+        "supplier": "Italian Imports Co.",
+        "ingredient": "Tomato Sauce",
+        "quantity_kg": 17.8,
+        "delivery_day": 10
+      }
+    ],
+    "delivery_history": [],
+    "menu_book": [
+      {
+        "name": "Pizza Margherita",
+        "category": "Pizza",
+        "base_price": 14.5,
+        "current_price": 16.5,
+        "is_active": true,
+        "ingredients": [
+          {
+            "ingredient": "Flour",
+            "quantity_kg": 0.25
+          },
+          {
+            "ingredient": "Tomato Sauce",
+            "quantity_kg": 0.09
+          },
+          {
+            "ingredient": "Mozzarella",
+            "quantity_kg": 0.11
+          }
+        ]
+      },
+      {
+        "name": "Pizza Pepperoni",
+        "category": "Pizza",
+        "base_price": 16.0,
+        "current_price": 18.0,
+        "is_active": true,
+        "ingredients": [
+          {
+            "ingredient": "Flour",
+            "quantity_kg": 0.25
+          },
+          {
+            "ingredient": "Tomato Sauce",
+            "quantity_kg": 0.085
+          },
+          {
+            "ingredient": "Mozzarella",
+            "quantity_kg": 0.1
+          },
+          {
+            "ingredient": "Pepperoni",
+            "quantity_kg": 0.07
+          }
+        ]
+      },
+      {
+        "name": "Mushroom Tagliatelle",
+        "category": "Pasta",
+        "base_price": 17.5,
+        "current_price": 20.0,
+        "is_active": true,
+        "ingredients": [
+          {
+            "ingredient": "Fresh Pasta",
+            "quantity_kg": 0.18
+          },
+          {
+            "ingredient": "Cream",
+            "quantity_kg": 0.12
+          },
+          {
+            "ingredient": "Mushrooms",
+            "quantity_kg": 0.09
+          }
+        ]
+      },
+      {
+        "name": "Spaghetti Carbonara",
+        "category": "Pasta",
+        "base_price": 16.5,
+        "current_price": 18.5,
+        "is_active": true,
+        "ingredients": [
+          {
+            "ingredient": "Fresh Pasta",
+            "quantity_kg": 0.18
+          },
+          {
+            "ingredient": "Cream",
+            "quantity_kg": 0.08
+          }
+        ]
+      },
+      {
+        "name": "Chicken Caesar Salad",
+        "category": "Salad",
+        "base_price": 15.0,
+        "current_price": 16.5,
+        "is_active": true,
+        "ingredients": [
+          {
+            "ingredient": "Chicken",
+            "quantity_kg": 0.14
+          },
+          {
+            "ingredient": "Lettuce",
+            "quantity_kg": 0.12
+          }
+        ]
+      },
+      {
+        "name": "Grilled Salmon",
+        "category": "Mains",
+        "base_price": 24.0,
+        "current_price": 26.5,
+        "is_active": true,
+        "ingredients": [
+          {
+            "ingredient": "Salmon",
+            "quantity_kg": 0.2
+          }
+        ]
+      },
+      {
+        "name": "Mushroom Risotto",
+        "category": "Mains",
+        "base_price": 19.0,
+        "current_price": 21.0,
+        "is_active": true,
+        "ingredients": [
+          {
+            "ingredient": "Mushrooms",
+            "quantity_kg": 0.12
+          },
+          {
+            "ingredient": "Cream",
+            "quantity_kg": 0.1
+          }
+        ]
+      },
+      {
+        "name": "Chicken Parmesan",
+        "category": "Mains",
+        "base_price": 20.0,
+        "current_price": 22.0,
+        "is_active": true,
+        "ingredients": [
+          {
+            "ingredient": "Chicken",
+            "quantity_kg": 0.18
+          },
+          {
+            "ingredient": "Tomato Sauce",
+            "quantity_kg": 0.08
+          },
+          {
+            "ingredient": "Mozzarella",
+            "quantity_kg": 0.06
+          }
+        ]
+      }
+    ],
+    "active_menu": [
+      "Pizza Margherita",
+      "Pizza Pepperoni",
+      "Mushroom Tagliatelle",
+      "Spaghetti Carbonara",
+      "Chicken Caesar Salad",
+      "Grilled Salmon",
+      "Mushroom Risotto",
+      "Chicken Parmesan"
+    ],
+    "staff_level": 7,
+    "staff_cost_per_person": 120.0,
+    "reputation_band": "Very Good",
+    "recent_reviews": [],
+    "customer_trend": "Stable",
+    "weather_today": "sunny",
+    "weather_forecast": [
+      "sunny",
+      "sunny",
+      "cloudy"
+    ],
+    "alerts": [],
+    "notes": "Day1 Mon sunny, demand avg~100. Start with 7 staff to keep costs lean. Aggressive pricing near 1.15-1.19x despite no history; will adjust by sales bands after a few days. Push Grilled Salmon as special to move 3d stock. Light marketing (40) to build covers without overpaying on a slower Monday.",
+    "tick_budget_ms": 30000
+  },
+  "rule_actions": [
+    {
+      "tool": "place_order",
+      "args": {
+        "supplier": "Fresh Farms NL",
+        "ingredient": "Mushrooms",
+        "quantity_kg": 9.1
+      },
+      "_source": "rule_reorder"
+    },
+    {
+      "tool": "place_order",
+      "args": {
+        "supplier": "Fresh Farms NL",
+        "ingredient": "Chicken",
+        "quantity_kg": 15.2
+      },
+      "_source": "rule_reorder"
+    },
+    {
+      "tool": "place_order",
+      "args": {
+        "supplier": "Canal Dairy Co.",
+        "ingredient": "Mozzarella",
+        "quantity_kg": 11.6
+      },
+      "_source": "rule_reorder"
+    },
+    {
+      "tool": "place_order",
+      "args": {
+        "supplier": "Italian Imports Co.",
+        "ingredient": "Flour",
+        "quantity_kg": 11.6
+      },
+      "_source": "rule_reorder"
+    },
+    {
+      "tool": "place_order",
+      "args": {
+        "supplier": "Italian Imports Co.",
+        "ingredient": "Fresh Pasta",
+        "quantity_kg": 10.0
+      },
+      "_source": "rule_reorder"
+    },
+    {
+      "tool": "place_order",
+      "args": {
+        "supplier": "Canal Dairy Co.",
+        "ingredient": "Cream",
+        "quantity_kg": 12.4
+      },
+      "_source": "rule_reorder"
+    },
+    {
+      "tool": "place_order",
+      "args": {
+        "supplier": "Nordic Fish Co.",
+        "ingredient": "Salmon",
+        "quantity_kg": 8.8
+      },
+      "_source": "rule_reorder"
+    },
+    {
+      "tool": "place_order",
+      "args": {
+        "supplier": "Fresh Farms NL",
+        "ingredient": "Lettuce",
+        "quantity_kg": 5.0
+      },
+      "_source": "rule_reorder"
+    },
+    {
+      "tool": "place_order",
+      "args": {
+        "supplier": "Italian Imports Co.",
+        "ingredient": "Tomato Sauce",
+        "quantity_kg": 10.0
+      },
+      "_source": "rule_reorder"
+    }
+  ],
+  "llm_actions": [
+    {
+      "tool": "set_staff_level",
+      "args": {
+        "level": 7
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_marketing_spend",
+      "args": {
+        "amount": 40
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Pizza Margherita",
+        "price": 16.5
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Pizza Pepperoni",
+        "price": 18.0
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Mushroom Tagliatelle",
+        "price": 20.0
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Spaghetti Carbonara",
+        "price": 18.5
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Chicken Caesar Salad",
+        "price": 17.8
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Grilled Salmon",
+        "price": 28.0
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Mushroom Risotto",
+        "price": 22.5
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Chicken Parmesan",
+        "price": 23.5
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_menu",
+      "args": {
+        "dishes": [
+          "Pizza Margherita",
+          "Pizza Pepperoni",
+          "Mushroom Tagliatelle",
+          "Spaghetti Carbonara",
+          "Chicken Caesar Salad",
+          "Grilled Salmon",
+          "Mushroom Risotto",
+          "Chicken Parmesan"
+        ]
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "offer_daily_special",
+      "args": {
+        "dish": "Grilled Salmon"
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "save_notes",
+      "args": {
+        "text": "Tue sunny, demand avg~125 but we saw 175 covers at 77% util with 7 staff, so capacity still fine. Keep lean staff=7 and light marketing=40. All dishes selling 15-27/day; push top sellers (Mushroom Risotto, Chicken Parmesan, Chicken Caesar Salad, Grilled Salmon) toward 1.18-1.19x within allowed range. Use Grilled Salmon as special again to clear 1d salmon. Maintain aggressive pricing while monitoring walkouts; if none and util <90%, keep pushing prices up."
+      },
+      "_source": "llm"
+    }
+  ],
+  "final_actions": [
+    {
+      "tool": "place_order",
+      "args": {
+        "supplier": "Fresh Farms NL",
+        "ingredient": "Mushrooms",
+        "quantity_kg": 9.1
+      },
+      "_source": "rule_reorder"
+    },
+    {
+      "tool": "place_order",
+      "args": {
+        "supplier": "Fresh Farms NL",
+        "ingredient": "Chicken",
+        "quantity_kg": 15.2
+      },
+      "_source": "rule_reorder"
+    },
+    {
+      "tool": "place_order",
+      "args": {
+        "supplier": "Canal Dairy Co.",
+        "ingredient": "Mozzarella",
+        "quantity_kg": 11.6
+      },
+      "_source": "rule_reorder"
+    },
+    {
+      "tool": "place_order",
+      "args": {
+        "supplier": "Italian Imports Co.",
+        "ingredient": "Flour",
+        "quantity_kg": 11.6
+      },
+      "_source": "rule_reorder"
+    },
+    {
+      "tool": "place_order",
+      "args": {
+        "supplier": "Italian Imports Co.",
+        "ingredient": "Fresh Pasta",
+        "quantity_kg": 10.0
+      },
+      "_source": "rule_reorder"
+    },
+    {
+      "tool": "place_order",
+      "args": {
+        "supplier": "Canal Dairy Co.",
+        "ingredient": "Cream",
+        "quantity_kg": 12.4
+      },
+      "_source": "rule_reorder"
+    },
+    {
+      "tool": "place_order",
+      "args": {
+        "supplier": "Nordic Fish Co.",
+        "ingredient": "Salmon",
+        "quantity_kg": 8.8
+      },
+      "_source": "rule_reorder"
+    },
+    {
+      "tool": "place_order",
+      "args": {
+        "supplier": "Fresh Farms NL",
+        "ingredient": "Lettuce",
+        "quantity_kg": 5.0
+      },
+      "_source": "rule_reorder"
+    },
+    {
+      "tool": "place_order",
+      "args": {
+        "supplier": "Italian Imports Co.",
+        "ingredient": "Tomato Sauce",
+        "quantity_kg": 10.0
+      },
+      "_source": "rule_reorder"
+    },
+    {
+      "tool": "set_staff_level",
+      "args": {
+        "level": 7
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_marketing_spend",
+      "args": {
+        "amount": 40
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Pizza Margherita",
+        "price": 16.5
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Pizza Pepperoni",
+        "price": 18.0
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Mushroom Tagliatelle",
+        "price": 20.0
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Spaghetti Carbonara",
+        "price": 18.5
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Chicken Caesar Salad",
+        "price": 17.8
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Grilled Salmon",
+        "price": 28.0
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Mushroom Risotto",
+        "price": 22.5
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_price",
+      "args": {
+        "dish": "Chicken Parmesan",
+        "price": 23.5
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "set_menu",
+      "args": {
+        "dishes": [
+          "Pizza Margherita",
+          "Pizza Pepperoni",
+          "Mushroom Tagliatelle",
+          "Spaghetti Carbonara",
+          "Chicken Caesar Salad",
+          "Grilled Salmon",
+          "Mushroom Risotto",
+          "Chicken Parmesan"
+        ]
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "offer_daily_special",
+      "args": {
+        "dish": "Grilled Salmon"
+      },
+      "_source": "llm"
+    },
+    {
+      "tool": "save_notes",
+      "args": {
+        "text": "Tue sunny, demand avg~125 but we saw 175 covers at 77% util with 7 staff, so capacity still fine. Keep lean staff=7 and light marketing=40. All dishes selling 15-27/day; push top sellers (Mushroom Risotto, Chicken Parmesan, Chicken Caesar Salad, Grilled Salmon) toward 1.18-1.19x within allowed range. Use Grilled Salmon as special again to clear 1d salmon. Maintain aggressive pricing while monitoring walkouts; if none and util <90%, keep pushing prices up."
+      },
+      "_source": "llm"
+    }
+  ]
+}

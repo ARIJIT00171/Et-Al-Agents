@@ -1,0 +1,964 @@
+{
+  "game_id": "4b73c59e_9113315109",
+  "scenario_fingerprint": "4b73c59e85eee657e27d44afae30f43469926661a5c3bae98a7223cddc0cdabf",
+  "current_day": 30,
+  "starting_cash": 15000.0,
+  "covers_by_dow": {
+    "Monday": [
+      59.0,
+      123.0,
+      94.0,
+      122.0
+    ],
+    "Tuesday": [
+      176.0,
+      161.0,
+      105.0,
+      59.0
+    ],
+    "Wednesday": [
+      192.0,
+      154.0,
+      139.0,
+      96.0
+    ],
+    "Thursday": [
+      172.0,
+      202.0,
+      148.0,
+      168.0
+    ],
+    "Friday": [
+      271.0,
+      166.0,
+      202.0,
+      301.0
+    ],
+    "Saturday": [
+      223.0,
+      155.0,
+      265.0,
+      337.0
+    ],
+    "Sunday": [
+      215.0,
+      141.0,
+      178.0
+    ]
+  },
+  "dish_sales": {
+    "Chicken Caesar Salad": [
+      24.0,
+      17.0,
+      19.0,
+      42.0,
+      52.0,
+      8.0,
+      43.0
+    ],
+    "Chicken Parmesan": [
+      14.0,
+      9.0,
+      20.0,
+      45.0,
+      44.0,
+      9.0,
+      1.0
+    ],
+    "Mushroom Tagliatelle": [
+      21.0,
+      19.0,
+      23.0,
+      13.0,
+      21.0,
+      38.0,
+      52.0
+    ],
+    "Pizza Pepperoni": [
+      9.0,
+      24.0,
+      13.0,
+      14.0,
+      26.0,
+      29.0,
+      29.0
+    ],
+    "Pizza Margherita": [
+      32.0,
+      18.0,
+      13.0,
+      19.0,
+      43.0,
+      54.0,
+      98.0
+    ],
+    "Grilled Salmon": [
+      17.0,
+      23.0,
+      13.0,
+      22.0,
+      37.0,
+      22.0,
+      49.0
+    ],
+    "Mushroom Risotto": [
+      12.0,
+      6.0,
+      22.0,
+      26.0,
+      47.0,
+      63.0,
+      29.0
+    ],
+    "Spaghetti Carbonara": [
+      21.0,
+      13.0,
+      17.0,
+      11.0,
+      19.0,
+      41.0,
+      37.0
+    ]
+  },
+  "history_log": [
+    "Sat: cov=265 rev=\u20ac5825 cash=\u20ac43135",
+    "Sun: cov=141 rev=\u20ac3045 cash=\u20ac43505",
+    "Mon: cov=94 rev=\u20ac2055 cash=\u20ac43664",
+    "Tue: cov=59 rev=\u20ac1357 cash=\u20ac43253",
+    "Wed: cov=96 rev=\u20ac2002 cash=\u20ac43447",
+    "Thu: cov=168 rev=\u20ac3574 cash=\u20ac44893",
+    "Fri: cov=301 rev=\u20ac6355 cash=\u20ac49206",
+    "Sat: cov=337 rev=\u20ac6959 cash=\u20ac53783",
+    "Sun: cov=178 rev=\u20ac3472 cash=\u20ac54856",
+    "Mon: cov=122 rev=\u20ac2846 cash=\u20ac56219"
+  ],
+  "stockout_days": [
+    "Sunday"
+  ],
+  "kitchen_bottleneck_log": [],
+  "hourly_covers_log": [
+    {
+      "day": 23,
+      "vec": [
+        0,
+        7,
+        5,
+        4,
+        0,
+        4,
+        3,
+        1,
+        15,
+        17,
+        3
+      ]
+    },
+    {
+      "day": 24,
+      "vec": [
+        0,
+        10,
+        0,
+        10,
+        6,
+        3,
+        13,
+        14,
+        20,
+        10,
+        10
+      ]
+    },
+    {
+      "day": 25,
+      "vec": [
+        1,
+        37,
+        19,
+        6,
+        2,
+        9,
+        4,
+        36,
+        15,
+        24,
+        5
+      ]
+    },
+    {
+      "day": 26,
+      "vec": [
+        9,
+        38,
+        32,
+        17,
+        7,
+        21,
+        17,
+        19,
+        77,
+        29,
+        32
+      ]
+    },
+    {
+      "day": 27,
+      "vec": [
+        12,
+        39,
+        33,
+        9,
+        11,
+        9,
+        22,
+        51,
+        59,
+        53,
+        27
+      ]
+    },
+    {
+      "day": 28,
+      "vec": [
+        17,
+        25,
+        33,
+        8,
+        13,
+        9,
+        21,
+        14,
+        38,
+        0,
+        0
+      ]
+    },
+    {
+      "day": 29,
+      "vec": [
+        12,
+        21,
+        14,
+        0,
+        0,
+        6,
+        2,
+        6,
+        37,
+        13,
+        10
+      ]
+    }
+  ],
+  "table_utilization_log": [
+    {
+      "day": 16,
+      "peak": 0.318
+    },
+    {
+      "day": 17,
+      "peak": 0.636
+    },
+    {
+      "day": 18,
+      "peak": 0.545
+    },
+    {
+      "day": 19,
+      "peak": 0.636
+    },
+    {
+      "day": 20,
+      "peak": 0.818
+    },
+    {
+      "day": 21,
+      "peak": 0.909
+    },
+    {
+      "day": 22,
+      "peak": 0.318
+    },
+    {
+      "day": 23,
+      "peak": 0.227
+    },
+    {
+      "day": 24,
+      "peak": 0.273
+    },
+    {
+      "day": 25,
+      "peak": 0.455
+    },
+    {
+      "day": 26,
+      "peak": 1.0
+    },
+    {
+      "day": 27,
+      "peak": 1.0
+    },
+    {
+      "day": 28,
+      "peak": 0.864
+    },
+    {
+      "day": 29,
+      "peak": 0.5
+    }
+  ],
+  "substitution_log": [
+    {
+      "day": 16,
+      "count": 0
+    },
+    {
+      "day": 17,
+      "count": 0
+    },
+    {
+      "day": 18,
+      "count": 0
+    },
+    {
+      "day": 19,
+      "count": 0
+    },
+    {
+      "day": 20,
+      "count": 0
+    },
+    {
+      "day": 21,
+      "count": 0
+    },
+    {
+      "day": 22,
+      "count": 0
+    },
+    {
+      "day": 23,
+      "count": 0
+    },
+    {
+      "day": 24,
+      "count": 0
+    },
+    {
+      "day": 25,
+      "count": 0
+    },
+    {
+      "day": 26,
+      "count": 0
+    },
+    {
+      "day": 27,
+      "count": 0
+    },
+    {
+      "day": 28,
+      "count": 0
+    },
+    {
+      "day": 29,
+      "count": 0
+    }
+  ],
+  "dishes_unavailable_log": [],
+  "ingredient_safety_bump": {},
+  "supplier_reliability": {
+    "Canal Dairy Co.": {
+      "alpha": 42.77970000000001,
+      "beta": 2.340299999999999,
+      "posterior_mean": 0.9481316489361702,
+      "n_samples": 43.1
+    },
+    "Fresh Farms NL": {
+      "alpha": 56.860199999999985,
+      "beta": 1.0397999999999996,
+      "posterior_mean": 0.9820414507772021,
+      "n_samples": 55.9
+    },
+    "Nordic Fish Co.": {
+      "alpha": 22.4,
+      "beta": 1.0,
+      "posterior_mean": 0.9572649572649573,
+      "n_samples": 21.4
+    },
+    "Italian Imports Co.": {
+      "alpha": 13.547899999999998,
+      "beta": 3.2321,
+      "posterior_mean": 0.8073837902264601,
+      "n_samples": 14.8
+    }
+  },
+  "reviews_log": [
+    {
+      "day_posted": 16,
+      "day_of_visit": 13,
+      "stars": 4.2
+    },
+    {
+      "day_posted": 16,
+      "day_of_visit": 14,
+      "stars": 2.2
+    },
+    {
+      "day_posted": 16,
+      "day_of_visit": 15,
+      "stars": 4.5
+    },
+    {
+      "day_posted": 17,
+      "day_of_visit": 9,
+      "stars": 2.8
+    },
+    {
+      "day_posted": 17,
+      "day_of_visit": 10,
+      "stars": 4.8
+    },
+    {
+      "day_posted": 18,
+      "day_of_visit": 1,
+      "stars": 3.4
+    },
+    {
+      "day_posted": 18,
+      "day_of_visit": 12,
+      "stars": 4.5
+    },
+    {
+      "day_posted": 18,
+      "day_of_visit": 13,
+      "stars": 3.4
+    },
+    {
+      "day_posted": 18,
+      "day_of_visit": 14,
+      "stars": 4.1
+    },
+    {
+      "day_posted": 18,
+      "day_of_visit": 15,
+      "stars": 2.4
+    },
+    {
+      "day_posted": 18,
+      "day_of_visit": 16,
+      "stars": 4.8
+    },
+    {
+      "day_posted": 18,
+      "day_of_visit": 17,
+      "stars": 4.8
+    },
+    {
+      "day_posted": 20,
+      "day_of_visit": 17,
+      "stars": 5.0
+    },
+    {
+      "day_posted": 20,
+      "day_of_visit": 18,
+      "stars": 3.9
+    },
+    {
+      "day_posted": 20,
+      "day_of_visit": 19,
+      "stars": 3.0
+    },
+    {
+      "day_posted": 21,
+      "day_of_visit": 14,
+      "stars": 5.0
+    },
+    {
+      "day_posted": 21,
+      "day_of_visit": 15,
+      "stars": 4.1
+    },
+    {
+      "day_posted": 21,
+      "day_of_visit": 16,
+      "stars": 3.6
+    },
+    {
+      "day_posted": 21,
+      "day_of_visit": 17,
+      "stars": 3.4
+    },
+    {
+      "day_posted": 21,
+      "day_of_visit": 18,
+      "stars": 4.2
+    },
+    {
+      "day_posted": 23,
+      "day_of_visit": 16,
+      "stars": 3.6
+    },
+    {
+      "day_posted": 23,
+      "day_of_visit": 17,
+      "stars": 5.0
+    },
+    {
+      "day_posted": 23,
+      "day_of_visit": 18,
+      "stars": 4.4
+    },
+    {
+      "day_posted": 23,
+      "day_of_visit": 19,
+      "stars": 4.7
+    },
+    {
+      "day_posted": 23,
+      "day_of_visit": 20,
+      "stars": 4.5
+    },
+    {
+      "day_posted": 23,
+      "day_of_visit": 21,
+      "stars": 4.1
+    },
+    {
+      "day_posted": 23,
+      "day_of_visit": 22,
+      "stars": 4.9
+    },
+    {
+      "day_posted": 25,
+      "day_of_visit": 17,
+      "stars": 3.4
+    },
+    {
+      "day_posted": 25,
+      "day_of_visit": 18,
+      "stars": 4.6
+    },
+    {
+      "day_posted": 25,
+      "day_of_visit": 19,
+      "stars": 3.2
+    },
+    {
+      "day_posted": 25,
+      "day_of_visit": 20,
+      "stars": 5.0
+    },
+    {
+      "day_posted": 25,
+      "day_of_visit": 21,
+      "stars": 4.1
+    },
+    {
+      "day_posted": 25,
+      "day_of_visit": 22,
+      "stars": 3.7
+    },
+    {
+      "day_posted": 25,
+      "day_of_visit": 23,
+      "stars": 3.5
+    },
+    {
+      "day_posted": 25,
+      "day_of_visit": 24,
+      "stars": 4.7
+    },
+    {
+      "day_posted": 27,
+      "day_of_visit": 17,
+      "stars": 4.9
+    },
+    {
+      "day_posted": 27,
+      "day_of_visit": 19,
+      "stars": 3.3
+    },
+    {
+      "day_posted": 27,
+      "day_of_visit": 20,
+      "stars": 3.4
+    },
+    {
+      "day_posted": 27,
+      "day_of_visit": 22,
+      "stars": 4.1
+    },
+    {
+      "day_posted": 27,
+      "day_of_visit": 24,
+      "stars": 3.1
+    },
+    {
+      "day_posted": 27,
+      "day_of_visit": 25,
+      "stars": 4.4
+    },
+    {
+      "day_posted": 27,
+      "day_of_visit": 26,
+      "stars": 4.9
+    },
+    {
+      "day_posted": 29,
+      "day_of_visit": 19,
+      "stars": 4.3
+    },
+    {
+      "day_posted": 29,
+      "day_of_visit": 20,
+      "stars": 3.6
+    },
+    {
+      "day_posted": 29,
+      "day_of_visit": 22,
+      "stars": 3.5
+    },
+    {
+      "day_posted": 29,
+      "day_of_visit": 24,
+      "stars": 3.5
+    },
+    {
+      "day_posted": 29,
+      "day_of_visit": 25,
+      "stars": 4.8
+    },
+    {
+      "day_posted": 29,
+      "day_of_visit": 26,
+      "stars": 3.6
+    },
+    {
+      "day_posted": 29,
+      "day_of_visit": 27,
+      "stars": 4.3
+    },
+    {
+      "day_posted": 29,
+      "day_of_visit": 28,
+      "stars": 3.7
+    }
+  ],
+  "reviews_rolling_avg": 3.91,
+  "customer_trend_log": [
+    "Stable",
+    "Stable",
+    "Stable",
+    "Stable",
+    "Stable",
+    "Stable",
+    "Stable",
+    "Stable",
+    "Stable",
+    "Stable"
+  ],
+  "in_recovery_mode_until": null,
+  "reputation_trajectory": [
+    "Very Good",
+    "Very Good",
+    "Very Good",
+    "Very Good",
+    "Very Good",
+    "Very Good",
+    "Very Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good",
+    "Good"
+  ],
+  "scenario_flags": {},
+  "alerts_seen": [],
+  "weather_history": [
+    "sunny",
+    "sunny",
+    "sunny",
+    "cloudy",
+    "cloudy",
+    "cloudy",
+    "sunny",
+    "stormy",
+    "sunny",
+    "rainy",
+    "cloudy",
+    "cloudy",
+    "stormy",
+    "cloudy",
+    "rainy",
+    "stormy",
+    "rainy",
+    "cloudy",
+    "rainy",
+    "cloudy",
+    "cloudy",
+    "stormy",
+    "rainy",
+    "rainy",
+    "sunny",
+    "cloudy",
+    "sunny",
+    "cloudy",
+    "sunny",
+    "cloudy"
+  ],
+  "cost_breakdown_log": [
+    {
+      "day": 0,
+      "staff": 0.0,
+      "fixed": 0.0,
+      "marketing": 0.0,
+      "waste": 0.0
+    },
+    {
+      "day": 1,
+      "staff": 840.0,
+      "fixed": 300.0,
+      "marketing": 40.0,
+      "waste": 0.0
+    },
+    {
+      "day": 2,
+      "staff": 840.0,
+      "fixed": 300.0,
+      "marketing": 40.0,
+      "waste": 0.0
+    },
+    {
+      "day": 3,
+      "staff": 960.0,
+      "fixed": 300.0,
+      "marketing": 60.0,
+      "waste": 344.51
+    },
+    {
+      "day": 4,
+      "staff": 1080.0,
+      "fixed": 300.0,
+      "marketing": 80.0,
+      "waste": 29.53
+    },
+    {
+      "day": 5,
+      "staff": 1320.0,
+      "fixed": 300.0,
+      "marketing": 180.0,
+      "waste": 14.19
+    },
+    {
+      "day": 6,
+      "staff": 1560.0,
+      "fixed": 300.0,
+      "marketing": 220.0,
+      "waste": 97.68
+    },
+    {
+      "day": 7,
+      "staff": 1560.0,
+      "fixed": 300.0,
+      "marketing": 220.0,
+      "waste": 1.85
+    },
+    {
+      "day": 8,
+      "staff": 960.0,
+      "fixed": 300.0,
+      "marketing": 0.0,
+      "waste": 90.69
+    },
+    {
+      "day": 9,
+      "staff": 840.0,
+      "fixed": 300.0,
+      "marketing": 40.0,
+      "waste": 137.73
+    },
+    {
+      "day": 10,
+      "staff": 1080.0,
+      "fixed": 300.0,
+      "marketing": 40.0,
+      "waste": 163.48
+    },
+    {
+      "day": 11,
+      "staff": 1080.0,
+      "fixed": 300.0,
+      "marketing": 60.0,
+      "waste": 400.51
+    },
+    {
+      "day": 12,
+      "staff": 1320.0,
+      "fixed": 300.0,
+      "marketing": 120.0,
+      "waste": 3.15
+    },
+    {
+      "day": 13,
+      "staff": 1200.0,
+      "fixed": 300.0,
+      "marketing": 80.0,
+      "waste": 133.08
+    },
+    {
+      "day": 14,
+      "staff": 1440.0,
+      "fixed": 300.0,
+      "marketing": 180.0,
+      "waste": 296.59
+    },
+    {
+      "day": 15,
+      "staff": 960.0,
+      "fixed": 300.0,
+      "marketing": 40.0,
+      "waste": 0.3
+    },
+    {
+      "day": 16,
+      "staff": 960.0,
+      "fixed": 300.0,
+      "marketing": 40.0,
+      "waste": 83.63
+    },
+    {
+      "day": 17,
+      "staff": 960.0,
+      "fixed": 300.0,
+      "marketing": 40.0,
+      "waste": 157.13
+    },
+    {
+      "day": 18,
+      "staff": 1080.0,
+      "fixed": 300.0,
+      "marketing": 80.0,
+      "waste": 172.55
+    },
+    {
+      "day": 19,
+      "staff": 1320.0,
+      "fixed": 300.0,
+      "marketing": 120.0,
+      "waste": 10.63
+    },
+    {
+      "day": 20,
+      "staff": 1440.0,
+      "fixed": 300.0,
+      "marketing": 180.0,
+      "waste": 21.71
+    },
+    {
+      "day": 21,
+      "staff": 1560.0,
+      "fixed": 300.0,
+      "marketing": 200.0,
+      "waste": 2.62
+    },
+    {
+      "day": 22,
+      "staff": 1200.0,
+      "fixed": 300.0,
+      "marketing": 40.0,
+      "waste": 52.06
+    },
+    {
+      "day": 23,
+      "staff": 960.0,
+      "fixed": 300.0,
+      "marketing": 20.0,
+      "waste": 163.68
+    },
+    {
+      "day": 24,
+      "staff": 960.0,
+      "fixed": 300.0,
+      "marketing": 40.0,
+      "waste": 85.52
+    },
+    {
+      "day": 25,
+      "staff": 1080.0,
+      "fixed": 300.0,
+      "marketing": 60.0,
+      "waste": 240.24
+    },
+    {
+      "day": 26,
+      "staff": 1320.0,
+      "fixed": 300.0,
+      "marketing": 180.0,
+      "waste": 52.65
+    },
+    {
+      "day": 27,
+      "staff": 1560.0,
+      "fixed": 300.0,
+      "marketing": 230.0,
+      "waste": 65.69
+    },
+    {
+      "day": 28,
+      "staff": 1560.0,
+      "fixed": 300.0,
+      "marketing": 220.0,
+      "waste": 101.52
+    },
+    {
+      "day": 29,
+      "staff": 1080.0,
+      "fixed": 300.0,
+      "marketing": 40.0,
+      "waste": 0.0
+    }
+  ],
+  "predictions_vs_actuals": [],
+  "llm_notes": "Day 30 Tue: Endgame with strong cash and stable demand. Keep all high-volume dishes at 1.19x cap to maximize margin; demand has remained solid even at top pricing. Slightly under-staff vs historical Tue average to avoid excess fixed cost given recent lower utilization. Light marketing only. Use Grilled Salmon as special to burn 9kg fish (2d) before expiry. Overall strategy: aggressive pricing, lean staffing, minimal discounts or promos.",
+  "llm_plan_for_today": null,
+  "dow_staff_floor": {},
+  "dow_marketing_budget": {},
+  "_supplier_history_snapshot": {
+    "Canal Dairy Co.": {
+      "alpha": 33.6,
+      "beta": 0.0
+    },
+    "Fresh Farms NL": {
+      "alpha": 42.6,
+      "beta": 0.0
+    },
+    "Nordic Fish Co.": {
+      "alpha": 18.8,
+      "beta": 0.0
+    },
+    "Italian Imports Co.": {
+      "alpha": 8.195,
+      "beta": 1.8049999999999997
+    }
+  }
+}

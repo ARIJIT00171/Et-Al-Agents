@@ -1,0 +1,12 @@
+{
+  "game_id": "1cacc2b4_9114755232",
+  "scenario": "supply_crisis",
+  "seed": 7,
+  "team_name": "Et_al_Agents",
+  "start_time": "2026-05-18T14:32:35Z",
+  "scenario_fingerprint": "1cacc2b4273f11a41d9afa8dcb2641889f4e11c50b7882dae5a022b09dc40f51",
+  "starting_cash": 15000.0,
+  "starting_alerts": [
+    "Industry analysts warn of potential disruptions in Mediterranean shipping lanes."
+  ]
+}

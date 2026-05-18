@@ -1,0 +1,12 @@
+{
+  "game_id": "5843e072_9113586399",
+  "scenario": "renovation",
+  "seed": 55,
+  "team_name": "A12",
+  "start_time": "2026-05-18T14:13:06Z",
+  "scenario_fingerprint": "5843e0728765c0c3e8ae0ff1ebe7b211a9c266f8f66bfac88629878277623829",
+  "starting_cash": 17000.0,
+  "starting_alerts": [
+    "The dining room renovation begins today. Half your tables are unavailable for the next two weeks."
+  ]
+}

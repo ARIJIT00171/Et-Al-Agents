@@ -1,0 +1,12 @@
+{
+  "game_id": "5843e072_9114512348",
+  "scenario": "renovation",
+  "seed": 7,
+  "team_name": "Et_al_Agents",
+  "start_time": "2026-05-18T14:28:32Z",
+  "scenario_fingerprint": "5843e0728765c0c3e8ae0ff1ebe7b211a9c266f8f66bfac88629878277623829",
+  "starting_cash": 17000.0,
+  "starting_alerts": [
+    "The dining room renovation begins today. Half your tables are unavailable for the next two weeks."
+  ]
+}
